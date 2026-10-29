@@ -10,8 +10,7 @@
 ```console
 atharv@coder-joshi:~$ cat about.txt
 Full-stack developer from Bengaluru. I like knowing how things work
-under the hood, which is why I'm building my own identity provider.
-MERN by trade. Curious about backend, auth, DevOps and AI.
+under the hood. MERN by trade. Curious about backend, auth, DevOps and AI.
 ```
 
 ```console
