@@ -1,55 +1,70 @@
-<p align="center">
-  <img src="./assets/banner-1.gif" width="100%" alt="banner" />
-</p>
+<div align="center">
+  <img src="https://github.com/coder-joshi/coder-joshi/raw/master/assets/banner-1.gif" alt="Atharv Joshi banner" width="100%" />
 
-<h1 align="center">👋 Hi, I'm Atharv Joshi</h1>
+  <h2>Atharv Joshi</h2>
+  <sub>full-stack developer · Bengaluru · building Autharis</sub>
+</div>
 
-<h3 align="center">
-Full Stack Web Developer
-</h3>
+&nbsp;
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Problem+Solver;Clean+Code+Enthusiast;" />
-</p>
+```console
+atharv@coder-joshi:~$ cat about.txt
+Full-stack developer from Bengaluru. I like knowing how things work
+under the hood, which is why I'm building my own identity provider.
+MERN by trade. Curious about backend, auth, DevOps and AI.
+```
 
----
-
-## 🚀 About Me
-
-- 🌱 Currently exploring Backend Development & Open Source
-- 💻 Building projects with MERN Stack
-- ⚡ Interested in AI, DevOps, and System Design
-- 📚 Learning something new every day
-- 🎯 Goal: Create impactful products and grow as a developer
-
----
-
-## 🛠️ Tech Stack
-
-### 🌐 Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,tailwind" />
-</p>
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python" />
-</p>
-
-### ⚙️ Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
-</p>
-
----
-
-## 📊 GitHub Stats
+```console
+atharv@coder-joshi:~$ ls ~/stack
+frontend/   html  css  javascript  typescript  react  tailwind
+backend/    node  express  mongodb  postgres  redis
+systems/    c  c++  python  linux  docker
+tooling/    git  github  vscode  vitest
+```
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=coder-joshi&show_icons=true&theme=tokyonight" />
-
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=coder-joshi&theme=tokyonight" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,nodejs,express,mongodb,postgres,redis,docker,linux,git&perline=14" alt="tech stack icons" />
 </p>
+
+```console
+atharv@coder-joshi:~$ cat now.md
+Building Autharis, a self-hostable identity provider (OIDC + OAuth 2.0).
+Early days, not production-ready, and learning a lot.
+```
+
+**[→ Take a look at Autharis](https://github.com/coder-joshi/Autharis)**
+
+```console
+atharv@coder-joshi:~$ cat ~/.principles
+1. read the docs (and the RFCs) first
+2. break things on purpose, then fix them properly
+3. write down the why, not just the what
+4. small commits, honest messages, zero final_final_v2
+```
+
+```console
+atharv@coder-joshi:~$ sudo make coffee
+[sudo] password for atharv: ********
+coffee brewed. commits incoming.
+```
+
+```console
+atharv@coder-joshi:~$ git log --stat
+```
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-joshi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+```console
+atharv@coder-joshi:~$ ping atharv
+```
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/atharvjoshi107/"><img src="https://img.shields.io/badge/LinkedIn-atharvjoshi107-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/coder-joshi/Autharis"><img src="https://img.shields.io/badge/Autharis-in%20progress-A78BFA?style=for-the-badge&logo=github&logoColor=white" alt="Autharis" /></a>
+</p>
+
+```console
+atharv@coder-joshi:~$ exit
+```
