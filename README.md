@@ -52,7 +52,7 @@ atharv@coder-joshi:~$ git log --stat
 ```
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coder-joshi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="./profile/streak.svg" alt="GitHub streak" />
 </p>
 
 ```console
